@@ -1,6 +1,7 @@
 /* Add CSS Styling */
 .avatar.proportioned {
     width: 300px;
+    /* from the solution it seems this "auto" tag wasn't needed */
     height: auto;
 }
 
